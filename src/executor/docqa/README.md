@@ -4,7 +4,7 @@ A Retrieval-Augmented Generation Executor.
 
 ## Production Deployment
 
-This executor has two configurations.
+This executor has three configurations.
 1. DocQA/WebQA: Retrieve information from the documents or web pages
 2. DatabaseQA(DBQA): Retrieve information from a pre-built vector database
 3. SearchQA: Retrieve information from a search engine
@@ -29,5 +29,5 @@ python ./docqa.py --access_code db-qa --api_base_url http://localhost/ --api_key
 
 ### SearchQA
 ```
-python ./searchqa.py --access_code search-qa --api_base_url http://localhost/ --api_key <KUWA_TOKEN> [--model <MODEL_NAME>] --google_api_key <GOOGLE_SEARCH_API_KEY> --google_cse_id <GOOGLE_CUSTOM_SEARCH_ENDING_ID> [--advanced_search_params <ADVANCED_SEARCH_PARAMETERS>]
+python ./searchqa.py --access_code search-qa --api_base_url http://localhost/ --api_key <KUWA_TOKEN> [--model <MODEL_NAME>] --google_api_key <GOOGLE_SEARCH_API_KEY> --google_cse_id <GOOGLE_CUSTOM_SEARCH_ENDINE_ID> [--advanced_search_params <ADVANCED_SEARCH_PARAMETERS>]
 ```
